@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Dataset and generated data
+data/
+output/
+outputs/
+logs/
+*.log
+
+# Secrets and credentials
+.env
+.streamlit/secrets.toml
+*.pem
+*.key
+id_rsa*
+
+# OS files
+.DS_Store
+Thumbs.db
+benchmark_results.txt
